@@ -1,0 +1,45 @@
+name: Switch banner by time of day
+
+# 한국 시간 기준으로 프로필 배너를 낮(06-17시), 저녁(17-20시), 밤(20-06시) 그림으로 바꾼다.
+on:
+  schedule:
+    - cron: '7 21 * * *' # 06:07 KST
+    - cron: '7 8 * * *'  # 17:07 KST
+    - cron: '7 11 * * *' # 20:07 KST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Pick the banner for the current hour
+        shell: bash
+        run: |
+          set -euo pipefail
+          hour=$((10#$(TZ=Asia/Seoul date +%H)))
+          if [ "$hour" -ge 6 ] && [ "$hour" -lt 17 ]; then scene=day
+          elif [ "$hour" -ge 17 ] && [ "$hour" -lt 20 ]; then scene=sunset
+          else scene=night; fi
+          test -s "assets/banner/$scene.svg"
+          cp "assets/banner/$scene.svg" assets/header.svg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/header.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: switch profile banner to $scene"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
