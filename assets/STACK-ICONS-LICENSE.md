@@ -1,8 +1,8 @@
 # Toolbox icon sources
 
-The stack SVG badges contain Devicon original icons from https://github.com/devicons/devicon/tree/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons (Java, Spring, PostgreSQL, MySQL, Redis, Elasticsearch, Docker, Jenkins, Git, GitHub Actions).
+The stack board (`stack.webp`) is a rendered image. It contains Devicon original icons from https://github.com/devicons/devicon/tree/v2.16.0/icons (Java, Spring, PostgreSQL, MySQL, Redis, Elasticsearch, React, TypeScript, JUnit, Vitest, GitLab, Git, Docker, Jenkins, GitHub Actions, Python) and Simple Icons marks from https://github.com/simple-icons/simple-icons (Spring Security, JSON Web Tokens, Flyway, MQTT; CC0 1.0).
 
-The Spring family mark identifies both Spring Boot and Spring Security; these are not claimed to be distinct product logos. JPA and QueryDSL use text-only badges rather than an unrelated library's logo. Badge frames and labels were added locally. Logos are used for identification, not endorsement; trademarks belong to their respective owners.
+The Spring leaf identifies Spring Boot. JPA, QueryDSL, REST, SSE, Web3Auth, Testcontainers and YOLOv8s are text-only rather than borrowing an unrelated logo. Logos are used for identification, not endorsement; trademarks belong to their respective owners.
 
 ## Devicon license
 

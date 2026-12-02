@@ -2,10 +2,10 @@
 
 ## Design
 
-- The hero and project marks in `assets/` are original SVGs. They contain no script, remote font or embedded external resource.
-- The README uses native Markdown/HTML for project descriptions and links. The core portfolio remains readable when an external badge is unavailable.
-- Both hero themes use the same geometry and copy. Update both `header-light.svg` and `header-dark.svg` together.
-- Toolbox badges are self-hosted SVGs with fixed, high-contrast label backgrounds and light logo tiles for both GitHub themes. Their Devicon sources and license are recorded in `assets/STACK-ICONS-LICENSE.md`. JPA and QueryDSL intentionally use text-only badges; Spring Boot and Spring Security share the Spring family mark.
+- `assets/hero-light.svg` and `assets/hero-dark.svg` are the README header. The headline and the note are embedded raster images; the three check marks are SVG paths drawn with a CSS animation. They contain no script, remote font or external resource. Update both themes together.
+- `assets/cover-*.webp` and `assets/stack.webp` are rendered from a local HTML layout (IBM Plex Sans KR, Nanum Pen Script) with real service screens. Re-render and replace the files to change their copy; keep the alt text in the README in step with them.
+- The stack board uses Devicon and Simple Icons marks. Sources and licenses are recorded in `assets/STACK-ICONS-LICENSE.md`.
+- The README uses native Markdown/HTML for project descriptions and links, so the profile stays readable when an image is unavailable.
 - `projects/` contains personal case studies, not copies of the team source repositories.
 
 ## Activity
@@ -22,8 +22,4 @@ Personal implementation, team decisions and team awards are intentionally distin
 
 ## References
 
-- [Caneco](https://github.com/caneco): concise profile hierarchy.
-- [DenverCoder1](https://github.com/DenverCoder1): generated profile graphics.
 - [snk](https://github.com/Platane/snk): contribution animation.
-
-No reference profile's art or text is copied into this design.
