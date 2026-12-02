@@ -1,6 +1,8 @@
-name: Switch banner by time of day
+name: Switch banner by time and season
 
-# 한국 시간 기준으로 프로필 배너를 낮(06-17시), 저녁(17-20시), 밤(20-06시) 그림으로 바꾼다.
+# 한국 시간 기준으로 프로필 배너를 바꾼다.
+#   시간대: 낮(06-17시), 저녁(17-20시), 밤(20-06시)
+#   계절: 봄(3-5월), 여름(6-8월), 가을(9-11월), 겨울(12-2월)
 on:
   schedule:
     - cron: '7 21 * * *' # 06:07 KST
@@ -25,14 +27,22 @@ jobs:
       - name: Check out profile
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - name: Pick the banner for the current hour
+      - name: Pick the banner for the current hour and month
         shell: bash
         run: |
           set -euo pipefail
           hour=$((10#$(TZ=Asia/Seoul date +%H)))
-          if [ "$hour" -ge 6 ] && [ "$hour" -lt 17 ]; then scene=day
-          elif [ "$hour" -ge 17 ] && [ "$hour" -lt 20 ]; then scene=sunset
-          else scene=night; fi
+          month=$((10#$(TZ=Asia/Seoul date +%m)))
+          if [ "$hour" -ge 6 ] && [ "$hour" -lt 17 ]; then time=day
+          elif [ "$hour" -ge 17 ] && [ "$hour" -lt 20 ]; then time=sunset
+          else time=night; fi
+          case "$month" in
+            3|4|5) season=spring ;;
+            6|7|8) season=summer ;;
+            9|10|11) season=autumn ;;
+            *) season=winter ;;
+          esac
+          scene="$time-$season"
           test -s "assets/banner/$scene.svg"
           cp "assets/banner/$scene.svg" assets/header.svg
           git config user.name 'github-actions[bot]'
