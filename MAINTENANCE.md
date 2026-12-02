@@ -2,10 +2,9 @@
 
 ## Design
 
-- `assets/hero-light.svg` and `assets/hero-dark.svg` are the README header. The headline and the note are embedded raster images; the three check marks are SVG paths drawn with a CSS animation. They contain no script, remote font or external resource. Update both themes together.
-- `assets/cover-*.webp` and `assets/stack.webp` are rendered from a local HTML layout (IBM Plex Sans KR, Nanum Pen Script) with real service screens. Re-render and replace the files to change their copy; keep the alt text in the README in step with them.
-- The stack board uses Devicon and Simple Icons marks. Sources and licenses are recorded in `assets/STACK-ICONS-LICENSE.md`.
-- The README uses native Markdown/HTML for project descriptions and links, so the profile stays readable when an image is unavailable.
+- `assets/header.svg` and `assets/footer.svg` are the wave banners. The greeting is an embedded raster image; the waves and the typing line are CSS animations inside the SVG. They contain no script, remote font or external resource.
+- `assets/cover-*.webp` are rendered from a local HTML layout with real service screens. Re-render and replace the files to change their copy; keep the alt text in the README in step with them.
+- Stack badges come from shields.io. The project descriptions stay readable when a badge is unavailable.
 - `projects/` contains personal case studies, not copies of the team source repositories.
 
 ## Activity
@@ -14,7 +13,7 @@
 
 Run the workflow successfully before publishing a README that references `assets/activity-light.svg` and `assets/activity-dark.svg`. Keep the last successful output on refresh failure. Do not substitute another user's contribution graph or example data.
 
-The solved.ac badge is the only external image-generation service in the README. Its direct profile link remains available independently. A tier value is not hardcoded because it can change.
+The solved.ac badge (mazassumnida) and the shields.io badges are the external image services in the README. A tier value is not hardcoded because it can change.
 
 ## Content
 
