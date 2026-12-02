@@ -56,7 +56,7 @@ Java와 Spring Boot로 API를 만드는 백엔드 개발자입니다.<br>
 
 <h2>📌 Projects</h2>
 
-<a href="projects/signull.md"><img src="assets/cover-signull.webp" width="100%" alt="Signull. 시험장의 AI 안경이 내는 신호를 잡아, 의심 자리를 감독관에게 알립니다. 2026년 10월부터 11월, 6인, 백엔드와 DB. SSAFY 자율 프로젝트 발표회 1등."></a>
+<a href="projects/signull.md"><img src="assets/cover-signull.webp" width="100%" alt="Signull. 시험장의 AI 안경이 내는 신호를 잡아, 의심 자리를 감독관에게 알립니다. 2026년 10월부터 11월, 6인, 백엔드와 DB. SSAFY 자율 프로젝트 발표회와 전시발표회 1등."></a>
 
 </div>
 
@@ -107,7 +107,7 @@ Java와 Spring Boot로 API를 만드는 백엔드 개발자입니다.<br>
 
 | | | |
 | :-: | :-- | :-- |
-| 🥇 | SSAFY 15기 자율 프로젝트 발표회 1등 | Signull, 2026.11 |
+| 🥇 | SSAFY 15기 자율 프로젝트 발표회 1등, 전시발표회 1등 | Signull, 2026.11 |
 | 🏅 | SSAFY 공통 프로젝트 우수상 | 도담, 2026.08 |
 | 🏅 | 한국소프트웨어종합학술대회 논문경진대회 장려상 | 공동저자, 2025.02 |
 | 🏆 | NHN Academy 최종발표회 대상 | NO24, 2024.05 |

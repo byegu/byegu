@@ -12,7 +12,7 @@
 | :-- | :-- | :-- |
 | 2026.10.06 – 11.18 | SSAFY 자율 프로젝트, 6인 | 백엔드, DB |
 
-Java 21, Spring Boot, PostgreSQL, Flyway, MQTT, React, Python을 썼습니다. 팀은 SSAFY 15기 자율 프로젝트 발표회에서 1등을 했습니다.
+Java 21, Spring Boot, PostgreSQL, Flyway, MQTT, React, Python을 썼습니다. 팀은 SSAFY 15기 자율 프로젝트 발표회와 전시발표회에서 모두 1등을 했습니다.
 
 ## 구조와 내 자리
 
