@@ -2,7 +2,7 @@
 
 ## Design
 
-- `assets/header.svg` and `assets/footer.svg` are the wave banners. The greeting is an embedded raster image; the waves and the typing line are CSS animations inside the SVG. They contain no script, remote font or external resource.
+- `assets/header.svg` is the name banner. The name is an embedded raster image; the wave lines are a CSS animation inside the SVG. It contains no script, remote font or external resource.
 - `assets/cover-*.webp` are rendered from a local HTML layout with real service screens. Re-render and replace the files to change their copy; keep the alt text in the README in step with them.
 - Stack badges come from shields.io. The project descriptions stay readable when a badge is unavailable.
 - `projects/` contains personal case studies, not copies of the team source repositories.

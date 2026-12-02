@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="안녕하세요, 백엔드 개발자 강병구입니다. 화면에 보인 결과를 데이터까지 따라가 확인합니다.">
+<img src="assets/header.svg" width="100%" alt="강병구, Backend Developer">
 
 <br><br>
 
@@ -128,9 +128,5 @@ Java와 Spring Boot로 API를 만드는 백엔드 개발자입니다.<br>
   <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
   <img src="assets/activity-light.svg" alt="GitHub 기여 기록" width="100%">
 </picture>
-
-<br>
-
-<img src="assets/footer.svg" width="100%" alt="">
 
 </div>
