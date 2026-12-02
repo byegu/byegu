@@ -2,7 +2,7 @@
 
 ## Design
 
-- `assets/header.svg` is the pixel-art name banner shown in the README. `assets/banner/<time>-<season>.svg` holds its twelve scenes (day, sunset, night × spring, summer, autumn, winter); `.github/workflows/banner-time.yml` copies the one for the current hour and month in Korea over `header.svg`. They are original drawings made of 6px cells; the name is an embedded raster image and the motion is CSS animation inside the SVG. They contain no script, remote font or external resource.
+- `assets/header.svg` is the pixel-art name banner shown in the README. `assets/banner/<time>-<season>.svg` holds its twelve scenes (day, sunset, night × spring, summer, autumn, winter); `.github/workflows/banner-time.yml` copies the one for the current hour and month in Korea over `header.svg`. They are original drawings made of 3px cells (a lakeside with mountains, a forest and a cabin, mirrored in the water); the backdrop and the name are embedded raster images and the motion is CSS animation inside the SVG. They contain no script, remote font or external resource.
 - `assets/cover-*.webp` are rendered from a local HTML layout with real service screens. Re-render and replace the files to change their copy; keep the alt text in the README in step with them.
 - Stack badges come from shields.io. The project descriptions stay readable when a badge is unavailable.
 - `projects/` contains personal case studies, not copies of the team source repositories.
